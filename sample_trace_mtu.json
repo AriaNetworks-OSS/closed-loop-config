@@ -1,0 +1,11 @@
+[
+{"ph":"M","pid":1,"name":"process_name","args":{"name":"Port configuration"}},
+{"ph":"M","pid":1,"tid":1,"name":"thread_name","args":{"name":"Ethernet1 - Step 1: Config saved (CONFIG_DB)"}},
+{"ph":"X","pid":1,"tid":1,"name":"Waiting for config to be forwarded","ts":0,"dur":957,"args":{"seq":[0,1]}},
+{"ph":"M","pid":1,"tid":2,"name":"thread_name","args":{"name":"Ethernet1 - Step 2: Sent to orchagent (APPL_DB)"}},
+{"ph":"X","pid":1,"tid":2,"name":"APPL_DB update pending consumption","ts":957,"dur":1262,"args":{"seq":[1,10]}},
+{"ph":"X","pid":1,"tid":2,"name":"APPL_DB update pending consumption","ts":5488,"dur":348,"args":{"seq":[11,12]}},
+{"ph":"M","pid":1,"tid":3,"name":"thread_name","args":{"name":"Ethernet1 - Step 3: Hardware port (ASIC_DB)"}},
+{"ph":"X","pid":1,"tid":3,"name":"Program MTU","ts":6139,"dur":4142,"args":{"seq":[13,15],"object_type":"SAI_OBJECT_TYPE_PORT","oid":"oid:0x1000000000006","attr":"SAI_PORT_ATTR_MTU"}},
+{"ph":"X","pid":1,"tid":2,"name":"APPL_DB update pending consumption","ts":8562,"dur":2209,"args":{"seq":[14,16]}}
+]

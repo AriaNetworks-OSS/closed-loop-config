@@ -1,0 +1,10 @@
+[
+{"ph":"M","pid":1,"name":"process_name","args":{"name":"Port configuration"}},
+{"ph":"M","pid":1,"tid":1,"name":"thread_name","args":{"name":"Ethernet1 - Step 1: Config saved (CONFIG_DB)"}},
+{"ph":"X","pid":1,"tid":1,"name":"Waiting for config to be forwarded","ts":0,"dur":725,"args":{"seq":[0,1]}},
+{"ph":"M","pid":1,"tid":2,"name":"thread_name","args":{"name":"Ethernet1 - Step 2: Sent to orchagent (APPL_DB)"}},
+{"ph":"X","pid":1,"tid":2,"name":"APPL_DB update pending consumption","ts":725,"dur":812,"args":{"seq":[1,10]}},
+{"ph":"M","pid":1,"tid":3,"name":"thread_name","args":{"name":"Ethernet1 - Step 3: Hardware port (ASIC_DB)"}},
+{"ph":"X","pid":1,"tid":3,"name":"Program LINK TRAINING ENABLE","ts":2131,"dur":70073,"args":{"seq":[11,14],"object_type":"SAI_OBJECT_TYPE_PORT","oid":"oid:0x1000000000006","attr":"SAI_PORT_ATTR_LINK_TRAINING_ENABLE"}},
+{"ph":"X","pid":1,"tid":2,"name":"APPL_DB update pending consumption","ts":4728,"dur":68578,"args":{"seq":[12,15]}}
+]
