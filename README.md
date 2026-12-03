@@ -51,7 +51,16 @@ ssh -L 8099:127.0.0.1:8099 admin@<switch>
 ```
 Then open the HTTP endpoint at `http://127.0.0.1:8099`.
 
-Sample Screenshots
+## Open the sample traces
+
+`sample_traces/` contains `sample_trace_mtu.json` and
+`sample_trace_link_training.json`.
+
+Open <https://ui.perfetto.dev> and drag either file onto the page, or click
+**Open trace file** in the left sidebar. No conversion needed — Perfetto reads
+Chrome JSON directly.
+
+## Sample Screenshots
 
 <img width="1237" height="834" alt="Screenshot 2026-10-01 at 9 22 31 PM" src="https://github.com/user-attachments/assets/d8bc5170-3e63-4f90-a223-b1f194a305fd" />
 
